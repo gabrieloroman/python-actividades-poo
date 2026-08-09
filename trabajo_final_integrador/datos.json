@@ -1,0 +1,130 @@
+[
+    {
+        "numeroId": 1,
+        "nombre": "Vehiculos de primera",
+        "sucursales": [
+            {
+                "numeroId": 1,
+                "direccion": "Martin Martinez N° 1234, Concordia, Entre Ríos, Argentina",
+                "ventas": [
+                    {
+                        "numeroId": 1,
+                        "fecha": "2025-09-15",
+                        "clienteId": 1,
+                        "vehiculoId": 3,
+                        "monto": 15000000
+                    }
+                ]
+            },
+            {
+                "numeroId": 2,
+                "direccion": "Ramon Ramirez N° 4567, Concordia, Entre Ríos, Argentina",
+                "ventas": [
+                    {
+                        "numeroId": 2,
+                        "fecha": "2025-09-21",
+                        "clienteId": 2,
+                        "vehiculoId": 7,
+                        "monto": 3000000
+                    }
+                ]
+            }
+        ],
+        "vehiculos": [
+            {
+                "numeroId": 1,
+                "marca": "Toyota",
+                "modelo": "Corolla",
+                "anio": 2020,
+                "caballosFuerza": 169,
+                "frenosAbs": true,
+                "airbags": 7,
+                "estadoId": 1,
+                "sucursalId": 1,
+                "tipo": "auto"
+            },
+            {
+                "numeroId": 2,
+                "marca": "Volkswagen",
+                "modelo": "Golf",
+                "anio": 2019,
+                "caballosFuerza": 148,
+                "frenosAbs": true,
+                "airbags": 7,
+                "estadoId": 1,
+                "sucursalId": 1,
+                "tipo": "auto"
+            },
+            {
+                "numeroId": 3,
+                "marca": "Ford",
+                "modelo": "Focus",
+                "anio": 2018,
+                "caballosFuerza": 168,
+                "frenosAbs": true,
+                "airbags": 6,
+                "estadoId": 2,
+                "sucursalId": 1,
+                "tipo": "auto"
+            },
+            {
+                "numeroId": 4,
+                "marca": "Chevrolet",
+                "modelo": "Cruze",
+                "anio": 2020,
+                "caballosFuerza": 153,
+                "frenosAbs": true,
+                "airbags": 6,
+                "estadoId": 1,
+                "sucursalId": 2,
+                "tipo": "auto"
+            },
+            {
+                "numeroId": 5,
+                "marca": "Honda",
+                "modelo": "Civic",
+                "anio": 2020,
+                "caballosFuerza": 174,
+                "frenosAbs": true,
+                "airbags": 6,
+                "estadoId": 1,
+                "sucursalId": 2,
+                "tipo": "auto"
+            },
+            {
+                "numeroId": 6,
+                "marca": "Honda",
+                "modelo": "CB500X",
+                "anio": 2020,
+                "cilindrada": 471,
+                "estadoId": 1,
+                "sucursalId": 2,
+                "tipo": "moto"
+            },
+            {
+                "numeroId": 7,
+                "marca": "Yamaha",
+                "modelo": "FZ25",
+                "anio": 2020,
+                "cilindrada": 249,
+                "estadoId": 2,
+                "sucursalId": 2,
+                "tipo": "moto"
+            }
+        ],
+        "clientes": [
+            {
+                "numeroId": 1,
+                "nombres": "Pedro",
+                "apellidos": "Perez",
+                "email": "pedro.perez@ejemplo.internal"
+            },
+            {
+                "numeroId": 2,
+                "nombres": "Fernando",
+                "apellidos": "Fernandez",
+                "email": "fernando.fernandez@ejemplo.internal"
+            }
+        ]
+    }
+]
